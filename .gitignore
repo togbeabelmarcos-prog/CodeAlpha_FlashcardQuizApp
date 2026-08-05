@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+*.spec
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Données locales de l'app (créées automatiquement au premier lancement,
+# spécifiques à chaque utilisateur — ne doivent pas être versionnées)
+.flashcard_app/
